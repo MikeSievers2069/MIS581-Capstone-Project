@@ -1,0 +1,4 @@
+"Model","Accuracy","Kappa"
+"Logistic Regression",0.0925925925925926,0
+"Random Forest",0.935897435897436,0
+"SVM",0.935897435897436,0
